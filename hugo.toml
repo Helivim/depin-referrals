@@ -1,0 +1,19 @@
+# Hugo config for the referral site. The GitHub Actions build injects the real
+# --baseURL automatically, so the value here is only a placeholder/fallback.
+baseURL = "https://Helivim.github.io/depin-referrals/"
+languageCode = "en-us"
+title = "Passive Bandwidth Income"
+enableRobotsTXT = true
+
+[params]
+  description = "Honest, tested guides to earning from your spare internet bandwidth."
+
+[markup.goldmark.renderer]
+  unsafe = true   # allow raw HTML in markdown (we control all content)
+
+[taxonomies]
+  tag = "tags"
+
+# Show newest posts first on list pages.
+[frontmatter]
+  date = ["date", "publishDate", "lastmod"]
